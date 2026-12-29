@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Português Interativo · De portuñol a portugués de verdad</title>
+<meta name="description" content="Programa de 7 módulos y un año de acompañamiento para hispanohablantes que quieren hablar portugués de verdad. Con Lina Giraldo, enseñando portugués desde 2013.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="De portuñol a portugués de verdad">
+<meta property="og:description" content="7 módulos y un año de acompañamiento con conversaciones con nativos. Garantía de 7 días.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2295012407374667');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=2295012407374667&ev=PageView&noscript=1"></noscript>
+<!-- Fin Meta Pixel -->
+<style>
+:root{
+  --verde:#1DD75B;
+  --verde-claro:#5CF08C;
+  --amarelo:#FFCE29;
+  --fundo:#07090A;
+  --fundo-2:#0C1012;
+  --fundo-3:#0A0D0F;
+  --texto:#F2F6F4;
+  --texto-suave:#A5B2AD;
+  --borda:rgba(255,255,255,.09);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  background:var(--fundo);
+  color:var(--texto);
+  font-family:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-weight:400;
+  line-height:1.6;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.env{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+section{position:relative;overflow-x:clip}
+
+/* brillos */
+.brillo{position:absolute;border-radius:50%;filter:blur(90px);pointer-events:none;z-index:0}
+.c{position:relative;z-index:1}
+
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:1.08;text-wrap-style:pretty}
+h1{font-size:clamp(2rem,8.4vw,3.6rem)}
+h2{font-size:clamp(1.6rem,6.4vw,2.7rem)}
+h3{font-size:1.09rem;letter-spacing:-.02em;line-height:1.3}
+p{text-wrap-style:pretty}
+.destaque{color:var(--verde-claro)}
+.destaque-am{color:var(--amarelo)}
+
+/* topo */
+.topo{
+  position:sticky;top:0;z-index:40;
+  background:rgba(7,9,10,.72);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--borda);
+}
+.topo .env{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.marca{font-weight:800;letter-spacing:-.03em;font-size:.95rem;white-space:nowrap}
+.marca span{color:var(--verde)}
+.topo-btn{
+  display:none;background:var(--verde);color:#042910;font-weight:800;
+  padding:9px 16px;border-radius:999px;text-decoration:none;font-size:.82rem;white-space:nowrap;
+}
+.barra-prog{position:absolute;left:0;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--verde),var(--amarelo));width:0}
+
+/* hero */
+.hero{padding:40px 0 48px;text-align:center}
+.hero .brillo{width:min(560px,120vw);height:420px;background:rgba(29,215,91,.17);top:-130px;left:50%;transform:translateX(-50%)}
+.etiqueta{
+  display:inline-block;border:1px solid var(--borda);background:rgba(255,255,255,.04);
+  padding:6px 14px;border-radius:999px;font-size:.73rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;color:var(--texto-suave);margin-bottom:18px;
+}
+.hero p.sub{
+  color:var(--texto-suave);font-size:1.06rem;margin:18px auto 0;max-width:38ch;
+}
+.btn{
+  display:inline-block;background:linear-gradient(135deg,var(--verde),var(--verde-claro));
+  color:#042910;font-weight:800;font-size:1.02rem;letter-spacing:-.01em;
+  padding:16px 30px;border-radius:999px;text-decoration:none;margin-top:24px;
+  box-shadow:0 10px 34px rgba(29,215,91,.3);transition:transform .18s ease,box-shadow .18s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px rgba(29,215,91,.42)}
+.btn-nota{display:block;color:var(--texto-suave);font-size:.8rem;margin-top:12px}
+
+/* faixa */
+.faixa{border-block:1px solid var(--borda);background:var(--fundo-2);padding:13px 0;overflow:hidden}
+.faixa-fila{display:flex;gap:40px;white-space:nowrap;animation:correr 26s linear infinite;width:max-content}
+.faixa-fila span{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--texto-suave)}
+.faixa-fila b{color:var(--verde)}
+@keyframes correr{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* bloques */
+.bloco{padding:60px 0}
+.bloco.alt{background:var(--fundo-2)}
+.bloco.alt2{background:var(--fundo-3)}
+.cabeca{text-align:center;max-width:34ch;margin:0 auto 34px}
+.cabeca p{color:var(--texto-suave);margin-top:12px;font-size:1rem}
+
+.falsos{display:grid;gap:14px}
+.falso{
+  border:1px solid var(--borda);border-left:3px solid var(--amarelo);
+  background:rgba(255,255,255,.03);border-radius:14px;padding:18px 20px;
+}
+.falso .par{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;margin-bottom:6px}
+.falso .es{font-weight:800;font-size:1.05rem}
+.falso .fl{color:var(--texto-suave);font-size:.9rem}
+.falso .pt{font-weight:800;font-size:1.05rem;color:var(--amarelo)}
+.falso p{color:var(--texto-suave);font-size:.93rem}
+
+.modulos{display:grid;gap:12px;counter-reset:m}
+.mod{
+  display:flex;gap:14px;align-items:flex-start;
+  border:1px solid var(--borda);background:rgba(255,255,255,.025);
+  border-radius:14px;padding:16px 18px;transition:border-color .2s ease,background .2s ease;
+}
+.mod:hover{border-color:rgba(29,215,91,.45);background:rgba(29,215,91,.05)}
+.mod .n{
+  flex:0 0 32px;height:32px;border-radius:50%;
+  background:rgba(29,215,91,.13);border:1px solid rgba(29,215,91,.4);
+  color:var(--verde-claro);font-weight:800;font-size:.85rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.mod .t strong{display:block;font-size:1rem;letter-spacing:-.02em}
+.mod .t span{color:var(--texto-suave);font-size:.88rem}
+
+.ano{display:grid;gap:14px;margin-top:6px}
+.item{
+  display:flex;gap:14px;align-items:flex-start;
+  border:1px solid var(--borda);background:rgba(255,255,255,.03);
+  border-radius:14px;padding:18px;
+}
+.ico{
+  flex:0 0 42px;height:42px;border-radius:50%;
+  background:rgba(7,9,10,.9);border:1px solid var(--borda);
+  display:flex;align-items:center;justify-content:center;position:relative;
+}
+.ico::after{content:"";position:absolute;inset:-7px;border-radius:50%;background:rgba(29,215,91,.2);filter:blur(12px);z-index:-1}
+.ico svg{width:22px;height:22px;stroke:var(--verde-claro);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.item .t strong{display:block;font-size:1rem;margin-bottom:3px;letter-spacing:-.02em}
+.item .t span{color:var(--texto-suave);font-size:.91rem}
+
+/* profe */
+.profe{
+  border:1px solid var(--borda);border-radius:20px;padding:26px 22px;
+  background:linear-gradient(170deg,rgba(29,215,91,.09),rgba(255,255,255,.02));
+}
+.profe .quien{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.profe .inicial{
+  flex:0 0 54px;height:54px;border-radius:50%;
+  background:linear-gradient(135deg,var(--verde),var(--amarelo));
+  color:#042910;font-weight:800;font-size:1.5rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.profe .quien b{display:block;font-size:1.12rem;letter-spacing:-.02em}
+.profe .quien span{color:var(--texto-suave);font-size:.87rem}
+.profe p{color:var(--texto-suave);margin-bottom:13px;font-size:.97rem}
+.profe p:last-child{margin-bottom:0}
+.profe strong{color:var(--texto)}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.dato{
+  border:1px solid rgba(29,215,91,.35);background:rgba(29,215,91,.09);
+  color:var(--verde-claro);border-radius:999px;padding:6px 13px;
+  font-size:.78rem;font-weight:700;
+}
+
+/* garantia */
+.garantia{text-align:center;position:relative}
+.garantia .brillo{width:min(420px,110vw);height:320px;background:rgba(255,206,41,.13);top:0;left:50%;transform:translateX(-50%)}
+.selo{
+  width:104px;height:104px;border-radius:50%;margin:0 auto 22px;
+  border:2px solid var(--amarelo);display:flex;flex-direction:column;
+  align-items:center;justify-content:center;background:rgba(255,206,41,.07);
+}
+.selo b{font-size:2rem;font-weight:800;color:var(--amarelo);line-height:1}
+.selo span{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--amarelo)}
+
+/* cierre */
+.cierre{text-align:center;padding:66px 0 72px}
+.cierre .brillo{width:min(540px,120vw);height:380px;background:rgba(29,215,91,.16);bottom:-120px;left:50%;transform:translateX(-50%)}
+
+/* rodape */
+footer{border-top:1px solid var(--borda);background:var(--fundo-2);padding:28px 0 90px;font-size:.8rem;color:var(--texto-suave)}
+footer p{margin-bottom:8px;max-width:62ch}
+
+/* boton fijo movil */
+.fijo{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:rgba(7,9,10,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-top:1px solid var(--borda);padding:11px 16px calc(11px + env(safe-area-inset-bottom));
+}
+.fijo a{
+  display:block;text-align:center;background:linear-gradient(135deg,var(--verde),var(--verde-claro));
+  color:#042910;font-weight:800;padding:14px;border-radius:999px;text-decoration:none;font-size:.97rem;
+}
+
+.filete{height:1px;background:linear-gradient(90deg,transparent,var(--borda) 18%,var(--borda) 82%,transparent);position:relative}
+.filete::after{content:"";position:absolute;left:50%;top:-2px;width:5px;height:5px;border-radius:50%;background:var(--verde);box-shadow:0 0 12px var(--verde);transform:translateX(-50%)}
+
+.rev{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rev.on{opacity:1;transform:none}
+
+@media (min-width:760px){
+  .hero{padding:72px 0 70px}
+  .bloco{padding:84px 0}
+  .falsos{grid-template-columns:repeat(3,1fr)}
+  .ano{grid-template-columns:repeat(2,1fr)}
+  .modulos{grid-template-columns:repeat(2,1fr)}
+  .profe{padding:40px}
+  .fijo{display:none}
+  .topo-btn{display:inline-block}
+  footer{padding-bottom:36px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  .rev{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="env">
+    <div class="marca">Português <span>Interativo</span></div>
+    <a class="topo-btn" href="https://go.hotmart.com/C109270585I">Ver el programa</a>
+  </div>
+  <div class="barra-prog" id="prog"></div>
+</header>
+
+<section class="hero">
+  <div class="brillo"></div>
+  <div class="env c">
+    <span class="etiqueta">Para hispanohablantes</span>
+    <h1>Entiendes el portugués.<br>Pero cuando hablas,<br>sale <span class="destaque">portuñol</span>.</h1>
+    <p class="sub">Siete módulos y un año de acompañamiento para llevarte hasta un nivel intermedio y conversar con confianza en el día a día, hablando y escribiendo.</p>
+    <a class="btn" href="https://go.hotmart.com/C109270585I">Quiero ver el programa</a>
+    <span class="btn-nota">Garantía de 7 días</span>
+  </div>
+</section>
+
+<div class="faixa">
+  <div class="faixa-fila">
+    <span>7 módulos</span><span><b>1 año</b> de acompañamiento</span><span>Conversaciones con <b>nativos</b></span><span>Plataforma de ejercicios</span><span>Garantía de <b>7 días</b></span>
+    <span>7 módulos</span><span><b>1 año</b> de acompañamiento</span><span>Conversaciones con <b>nativos</b></span><span>Plataforma de ejercicios</span><span>Garantía de <b>7 días</b></span>
+  </div>
+</div>
+
+<section class="bloco">
+  <div class="env c">
+    <div class="cabeca rev">
+      <h2>El parecido es la <span class="destaque-am">trampa</span></h2>
+      <p>Entiendes bastante. Te haces entender a medias. Y ahí te quedas, años, creyendo que ya casi hablas portugués.</p>
+    </div>
+    <div class="falsos">
+      <div class="falso rev">
+        <div class="par"><span class="es">exquisito</span><span class="fl">suena igual a</span><span class="pt">esquisito</span></div>
+        <p>En portugués no significa delicioso. Significa raro.</p>
+      </div>
+      <div class="falso rev">
+        <div class="par"><span class="es">oficina</span><span class="fl">se escribe igual que</span><span class="pt">oficina</span></div>
+        <p>Para un brasileño no es donde trabajas. Es el taller donde le arreglan el carro.</p>
+      </div>
+      <div class="falso rev">
+        <div class="par"><span class="es">todo</span><span class="fl">no es</span><span class="pt">tudo</span></div>
+        <p>Dos palabras distintas, dos usos distintos. Es el módulo 7 del programa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="filete"></div>
+
+<section class="bloco alt">
+  <div class="env c">
+    <div class="cabeca rev">
+      <h2>A dónde vas a <span class="destaque">llegar</span></h2>
+      <p>De cero, o desde tu nivel inicial, a un nivel intermedio en el que te comunicas con confianza en cualquier aspecto del día a día, tanto de forma oral como escrita.</p>
+    </div>
+    <div class="modulos">
+      <div class="mod rev"><div class="n">1</div><div class="t"><strong>Introdução</strong><span>Pronunciación y primeras palabras</span></div></div>
+      <div class="mod rev"><div class="n">2</div><div class="t"><strong>Quem sou?</strong><span>Preposiciones, contracciones, familia y posesivos</span></div></div>
+      <div class="mod rev"><div class="n">3</div><div class="t"><strong>O que faço</strong><span>Presente simple, rutina y profesiones</span></div></div>
+      <div class="mod rev"><div class="n">4</div><div class="t"><strong>Como foi?</strong><span>Plurales, pretérito perfecto, ciudad, transporte y demostrativos</span></div></div>
+      <div class="mod rev"><div class="n">5</div><div class="t"><strong>Minhas lembranças</strong><span>Pretérito imperfecto, ropa, colores, preguntas y los porqués</span></div></div>
+      <div class="mod rev"><div class="n">6</div><div class="t"><strong>Meus planos pro futuro</strong><span>Futuro inmediato y futuro del presente</span></div></div>
+      <div class="mod rev"><div class="n">7</div><div class="t"><strong>Bora!</strong><span>Partes del cuerpo, imperativo, todo vs. tudo y resumen de tiempos verbales</span></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="filete"></div>
+
+<section class="bloco">
+  <div class="env c">
+    <div class="cabeca rev">
+      <h2>No es un curso de videos.<br>Es un <span class="destaque">año</span>.</h2>
+      <p>Los siete módulos son el comienzo. Lo que viene después es lo que de verdad te hace hablar.</p>
+    </div>
+    <div class="ano">
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M8 10h8M8 14h5"/><path d="M21 12a9 9 0 1 1-3.2-6.9"/><path d="M3 20l1.5-4"/></svg></div>
+        <div class="t"><strong>Conversaciones con nativos</strong><span>Práctica real de habla, no solo teoría en pantalla.</span></div>
+      </div>
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div class="t"><strong>Un año de acompañamiento</strong><span>Sesiones constantes de práctica durante doce meses.</span></div>
+      </div>
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></div>
+        <div class="t"><strong>Plataforma de ejercicios</strong><span>Ejercicios de cada tema para medir cómo vas.</span></div>
+      </div>
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><path d="M5 4h14v16H5z"/></svg></div>
+        <div class="t"><strong>Checklist de tu avance</strong><span>Para descargar y saber siempre en qué punto estás.</span></div>
+      </div>
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></div>
+        <div class="t"><strong>Música, películas y libros</strong><span>Fonética, vocabulario y gramática con material de verdad.</span></div>
+      </div>
+      <div class="item rev">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M6 3h12v7a6 6 0 0 1-12 0z"/><path d="M12 16v5M8 21h8"/></svg></div>
+        <div class="t"><strong>Juegos interactivos</strong><span>Práctica que no se siente como estudiar.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="filete"></div>
+
+<section class="bloco alt2">
+  <div class="env c">
+    <div class="cabeca rev">
+      <h2>Quien te enseña hizo<br>el <span class="destaque">mismo camino</span></h2>
+    </div>
+    <div class="profe rev">
+      <div class="quien">
+        <div class="inicial">L</div>
+        <div><b>Lina Giraldo</b><span>Português com Lina · Medellín, Colombia</span></div>
+      </div>
+      <div class="datos">
+        <span class="dato">Enseña portugués desde 2013</span>
+        <span class="dato">Intercambio en Salvador, Bahía</span>
+        <span class="dato">100% de evaluaciones positivas</span>
+      </div>
+      <p><strong>Lina habla español y aprendió portugués.</strong> Pasó exactamente por donde vas a pasar tú: los falsos amigos, el portuñol, los sonidos que en español no existen.</p>
+      <p>Es administradora de empresas de profesión, pero desde 2013 se dedica a enseñar portugués. Ese mismo año hizo un intercambio académico en Salvador, Bahía, y desde entonces no paró. Sus amigos brasileños le dicen <strong>colomBAIANA</strong>.</p>
+      <p>Por eso no te va a explicar el portugués como se lo explicarías a un brasileño. Te lo explica desde el español, que es desde donde tú lo estás escuchando.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bloco garantia">
+  <div class="brillo"></div>
+  <div class="env c">
+    <div class="selo rev"><b>7</b><span>días</span></div>
+    <div class="cabeca rev">
+      <h2>Lo pruebas <span class="destaque-am">sin riesgo</span></h2>
+      <p>Si entras al programa y no es lo que esperabas, pides la devolución de tu dinero dentro de los primeros 7 días.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cierre">
+  <div class="brillo"></div>
+  <div class="env c">
+    <h2 class="rev">Deja de entender.<br>Empieza a <span class="destaque">hablar</span>.</h2>
+    <p class="sub rev" style="color:var(--texto-suave);margin:16px auto 0;max-width:36ch">Siete módulos, un año de acompañamiento y conversaciones con nativos.</p>
+    <a class="btn rev" href="https://go.hotmart.com/C109270585I">Quiero ver el programa</a>
+    <span class="btn-nota">Garantía de 7 días · Pago seguro por Hotmart</span>
+  </div>
+</section>
+
+<footer>
+  <div class="env">
+    <p>Esta página presenta el programa <strong>Português Interativo</strong>, creado e impartido por Lina Giraldo (Português com Lina). El contenido, la plataforma y el soporte son responsabilidad de la productora.</p>
+    <p>Quien publica esta página es un <strong>afiliado independiente</strong>, no es el autor del programa ni forma parte del equipo de Português com Lina. Al comprar a través de los enlaces de esta página, el afiliado recibe una comisión, sin ningún costo adicional para ti.</p>
+    <p>El precio, las condiciones de pago y la garantía de 7 días son los que aparecen en la página oficial de compra en Hotmart.</p>
+  </div>
+</footer>
+
+<div class="fijo"><a href="https://go.hotmart.com/C109270585I">Quiero ver el programa</a></div>
+
+<script>
+(function(){
+  var prog=document.getElementById('prog');
+  function onScroll(){
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?(window.scrollY/h)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});
+    },{rootMargin:'0px 0px -8% 0px',threshold:.08});
+    document.querySelectorAll('.rev').forEach(function(el,i){
+      el.style.transitionDelay=(Math.min(i%4,3)*60)+'ms';
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.rev').forEach(function(el){el.classList.add('on');});
+  }
+
+  /* Evento de clique nos botones hacia el checkout */
+  document.querySelectorAll('a[href*="go.hotmart.com"]').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.fbq){fbq('track','InitiateCheckout',{content_name:'Portugues Interativo'});}
+    });
+  });
+})();
+</script>
+</body>
+</html>
